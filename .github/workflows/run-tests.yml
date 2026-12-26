@@ -31,7 +31,7 @@ jobs:
         run: npm run lint
 
       - name: Run tests
-        run: npm run ci-test
+        run: npm test
 
-      - name: Run webpack
-        run: npm run build-production
+      - name: Run build
+        run: npm run build
