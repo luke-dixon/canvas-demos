@@ -16,9 +16,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v2
 
-      - name: Install browser
-        run: sudo apt-get install chromium-chromedriver
-
       - name: Use Node.js ${{ matrix.node-version }}
         uses: actions/setup-node@v1
         with:
@@ -31,10 +28,10 @@ jobs:
         run: npm run lint
 
       - name: Run tests
-        run: npm run ci-test
+        run: npm test
 
-      - name: Run webpack
-        run: npm run build-production
+      - name: Build
+        run: npm run build
 
       - name: Deploy
         uses: JamesIves/github-pages-deploy-action@3.7.1

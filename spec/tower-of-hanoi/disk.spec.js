@@ -1,3 +1,5 @@
+import {describe, expect, it} from 'vitest';
+
 import {Disk} from '../../src/tower-of-hanoi/disk';
 
 describe('A disk', function () {

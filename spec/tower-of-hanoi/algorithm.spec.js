@@ -1,3 +1,4 @@
+import {describe, expect, it} from 'vitest';
 import 'regenerator-runtime/runtime';
 import {solve} from '../../src/tower-of-hanoi/algorithm';
 
